@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>For Kekey, With Love 💕</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<canvas id="bgc"></canvas>
+
+<!-- Butterflies -->
+<div class="butterfly">🦋</div>
+<div class="butterfly">🦋</div>
+<div class="butterfly">🦋</div>
+
+<!-- Chat bubbles (injected by JS) -->
+
+<!-- Nav -->
+<nav id="nav">
+  <div class="dot on"  data-i="0" title="Pembuka"></div>
+  <div class="dot"     data-i="1" title="Kata Romantis"></div>
+  <div class="dot"     data-i="2" title="Foto"></div>
+  <div class="dot"     data-i="3" title="Musik"></div>
+  <div class="dot"     data-i="4" title="Penutup"></div>
+</nav>
+
+<div id="scroll-hint">
+  <span>scroll</span>
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+    <path d="M8 2v12M3 9l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</div>
+
+<!-- ════ P1 OPENING ════ -->
+<div class="page active" id="p1">
+  <div class="p1-bg"></div>
+  <div class="p1-line"></div><div class="p1-line"></div><div class="p1-line"></div>
+  <span class="rose-deco" style="top:12%;left:8%;animation-delay:0s;">🌹</span>
+  <span class="rose-deco" style="top:18%;right:10%;animation-delay:1.2s;font-size:1rem;">🌸</span>
+  <span class="rose-deco" style="bottom:20%;left:12%;animation-delay:2.4s;font-size:1rem;">💕</span>
+  <span class="rose-deco" style="bottom:15%;right:8%;animation-delay:.8s;">🌷</span>
+  <span class="rose-deco" style="top:50%;left:5%;animation-delay:1.8s;font-size:.9rem;">✨</span>
+  <span class="rose-deco" style="top:42%;right:6%;animation-delay:3s;font-size:.9rem;">💗</span>
+  <div style="position:relative;z-index:5;display:flex;flex-direction:column;align-items:center;">
+    <p class="p1-tag up">14 Februari · For You</p>
+    <h1 class="p1-name up" style="transition-delay:.15s;">Happy<br>Valentine's<em>Kekey 💕</em></h1>
+    <p class="p1-sub up" style="transition-delay:.3s;">Setiap hariku, Indah karnamu<br>-Kekey.</p>
+    <span class="p1-heart up" style="transition-delay:.45s;">💗</span>
+  </div>
+</div>
+
+<!-- ════ P2 ROMANTIC ════ -->
+<div class="page" id="p2">
+  <div class="p2-bg"></div>
+  <div class="p2-inner">
+    <div>
+      <p class="sec-label up">Kata-kata Untukmu</p>
+      <h2 class="sec-heading up" style="transition-delay:.1s;">Semua yang ingin<br>aku katakan padamu,<br><em>Kekey.</em></h2>
+    </div>
+    <div class="quotes-bento">
+      <div class="qb up" style="transition-delay:.05s"><div class="qb-num">01</div><p class="qb-text">kamuu bukan cumaa pacarr akuu, kamu ituu alasann akuu tersenyum setiap pagi. setiap detik bersamamu rasanya kayaa hadiah yang gaa ternilai harganya.</p><span class="qb-icon">🌹</span></div>
+      <div class="qb up" style="transition-delay:.12s"><div class="qb-num">02</div><p class="qb-text">di antara jutaan bintang di langit, mataku selalu mencari cahayamu. kamu adalah bintang paling terang di seluruh semesta. tapi ini bukan soal alam semesta.</p><span class="qb-icon">⭐</span></div>
+      <div class="qb up" style="transition-delay:.19s"><div class="qb-num">03</div><p class="qb-text">cinta aku padamu bukan diukur dari seberapa sering aku berkata "aku sayang kamu", tapi dari seberapa aku menjaga hatimu dengan rasa tanggung jawab aku.</p><span class="qb-icon">🦋</span></div>
+      <div class="qb up" style="transition-delay:.26s"><div class="qb-num">04</div><p class="qb-text">kamu adalah rumah yang selalu ingin aku pulang. pelukan hangat di saat aku kehujan, kesepian, kedinginan. kamuu selaluu menjadi tawa yang mengisi ruang sepi dalam hati aku.</p><span class="qb-icon">🏡</span></div>
+      <div class="qb up" style="transition-delay:.33s"><div class="qb-num">05</div><p class="qb-text">terima kasih sudah hadir. terima kasih udah mau bersama orang sederhana seperti aku. kamu adalah hal terbaik dalam hidupku kedua setelah ibu aku.</p><span class="qb-icon">💌</span></div>
+      <div class="qb up" style="transition-delay:.40s"><div class="qb-num">06</div><p class="qb-text">kalau cinta bisa diukur, rasa cinta aku kepadamu melebihi dalemnya palung mariana. dan setiap harinya, cinta itu terus mendalamm tanpa henti.</p><span class="qb-icon">🌊</span></div>
+    </div>
+    <div>
+      <p class="sec-label up" style="transition-delay:.05s">Pantun Cinta</p>
+      <div class="pantun-row">
+        <div class="pant up" style="transition-delay:.1s"><div class="pant-label">Pantun I</div><p>Bunga mawar merah merekah indah,<br>Ditanam di taman penuh embun pagi.<br>Sayang padamu tiada tergoyah,<br>Kamu satu-satunya dalam hati ini.</p></div>
+        <div class="pant up" style="transition-delay:.18s"><div class="pant-label">Pantun II</div><p>Pergi ke pasar membeli selendang,<br>Selendang merah warna ceria.<br>Hati ini sudah lama terpandang,<br>Padamu Kekey, pujaan jiwa.</p></div>
+        <div class="pant up" style="transition-delay:.26s"><div class="pant-label">Pantun III</div><p>Bintang berkelip di malam hari,<br>Bulan bersinar cantik bersahaja.<br>Satu pintaku dari lubuk hati,<br>Tetaplah bersamaku selamanya.</p></div>
+        <div class="pant up" style="transition-delay:.34s"><div class="pant-label">Pantun IV</div><p>Jalan-jalan ke kota Bandung,<br>Jangan lupa beli batagor.<br>Hatiku selalu merindu dan kangen,<br>Kekeyku tercinta, kamu idamanku.</p></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════ P3 PHOTOS ════ -->
+<div class="page" id="p3">
+  <div class="p3-bg"></div>
+  <p class="p3-label">Musium Kekey</p>
+  <h2 class="p3-title">Foto-foto <em>Indahmu</em> 📸</h2>
+  <div class="scatter-wrap">
+    <div class="frame"><img src="KEKEYYY/foto1.jpg" onerror="this.style.display='none';this.parentNode.innerHTML='<div class=\'inner\'><span class=\'ico\'>🌸</span><span class=\'lbl\'>Foto Kekey 1</span></div>'"></div>
+    <div class="frame"><img src="KEKEYYY/foto2.jpg" onerror="this.style.display='none';this.parentNode.innerHTML='<div class=\'inner\'><span class=\'ico\'>🌹</span><span class=\'lbl\'>Foto Kekey 2</span></div>'"></div>
+    <div class="frame"><img src="KEKEYYY/foto3.jpg" onerror="this.style.display='none';this.parentNode.innerHTML='<div class=\'inner\'><span class=\'ico\'>✨</span><span class=\'lbl\'>Foto Kekey 3</span></div>'"></div>
+    <div class="frame"><img src="KEKEYYY/foto4.jpg" onerror="this.style.display='none';this.parentNode.innerHTML='<div class=\'inner\'><span class=\'ico\'>💗</span><span class=\'lbl\'>Foto Kekey 4</span></div>'"></div>
+    <div class="frame"><img src="KEKEYYY/foto5.jpg" onerror="this.style.display='none';this.parentNode.innerHTML='<div class=\'inner\'><span class=\'ico\'>🦋</span><span class=\'lbl\'>Foto Kekey 5</span></div>'"></div>
+    <div class="frame"><img src="KEKEYYY/foto6.jpg" onerror="this.style.display='none';this.parentNode.innerHTML='<div class=\'inner\'><span class=\'ico\'>🌷</span><span class=\'lbl\'>Foto Kekey 6</span></div>'"></div>
+  </div>
+  <center class="p3-caption">klik fotonya kalau kamu mau liat<br> lebih deket kecantikan kamu ya sayang 🤍</center>
+</div>
+
+<!-- ════ P4 MUSIC ════ -->
+<div class="page" id="p4">
+  <div class="p4-bg"></div>
+  <div class="p4-inner">
+    <div>
+      <p class="sec-label up">Lagu Favorit</p>
+      <h2 class="sec-heading up" style="transition-delay:.1s;">Musik yang selalu<br>membuatku teringat<br><em>kamu, Kekey.</em></h2>
+    </div>
+    <div class="sp-grid">
+      <div class="sp-card up" style="transition-delay:.05s">
+        <div class="sp-num">Track 01</div><h4>Lagu Favorit #1</h4><p class="sp-note">setiap nada bikin ngingetin kamuu muluu </p>
+        <iframe src="https://open.spotify.com/embed/track/630DpnzdfjdVqv2yLfPbAX?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius:12px;"></iframe>
+      </div>
+      <div class="sp-card up" style="transition-delay:.14s">
+        <div class="sp-num">Track 02</div><h4>Lagu Favorit #2</h4><p class="sp-note">lagu ini selalu ngebuat aku selalu keingett senyum kamu</p>
+        <iframe src="https://open.spotify.com/embed/track/1tqPw8Hf88h24Bpt2SzuYE?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius:12px;"></iframe>
+      </div>
+      <div class="sp-card up" style="transition-delay:.23s">
+        <div class="sp-num">Track 03</div><h4>Lagu Favorit #3</h4><p class="sp-note">aku dengarin sambil mikirin kamuu setiap saat</p>
+        <iframe src="https://open.spotify.com/embed/track/1nYdkPCbHdYi4w7s2L6SHA?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius:12px;"></iframe>
+      </div>
+      <div class="sp-card up" style="transition-delay:.32s">
+        <div class="sp-num">Track 04</div><h4>Lagu Favorit #4</h4><p class="sp-note">setiap lirik terasa seperti ditulis untukmu </p>
+        <iframe src="https://open.spotify.com/embed/track/6Dh1zHQjEaOp29VW9pp3xG?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius:12px;"></iframe>
+      </div>
+    </div>
+    <div class="music-note-card up" style="transition-delay:.42s">
+      <p>lagu lagu ini kaya jejak kamu sama aku, sayangg. setiap nada, setiap lirik semuanya bercerita tentang kamu dan betapa aku mencintaimu :((</p>
+    </div>
+  </div>
+</div>
+
+<!-- ════ P5 CLOSING ════ -->
+<div class="page" id="p5">
+  <div class="p5-bg"></div>
+  <div class="p5-inner">
+    <p class="p5-sup up" style="margin-top:2rem;">Valentine's Day · 14 Februari</p>
+    <h2 class="p5-big up" style="transition-delay:.12s;">Untuk<br>Kekey,<em>SAYANGG💝</em></h2>
+    <div class="closing-cards">
+      <div class="cc up" style="transition-delay:.2s"><span class="cc-icon">🌹</span><strong>For u</strong><br><br>makasii yaa udaa selalu ada buat aku, maaf kalau aku kadang bikin kamu kesel atau marah, maaf kalau aku orangnya gaa sempurna. tapi aku janji aku bakal terus berusaha jadi yang terbaik buat kamu, karena kamu pantas dapetin yang terbaik dari aku.</div>
+      <div class="cc up" style="transition-delay:.28s"><span class="cc-icon">💕</span>kamu mungkin gaa selalu tauu betapa kamu berarti bagi akuu. tapi tolong kamuu percaya, namamu selalu ada dalam setiap doa yang kupanjatkan setiap malam.</div>
+      <div class="cc up" style="transition-delay:.36s"><span class="cc-icon">✨</span>maaff kalau kadang akuu banyak ngeluhnyaa, banyakk manjaanyaa, banyakk mintaa kasiii sayangg. karna aku ngerasa cuma kamu yang paham perasaan aku. makasii yaa sayangg</div>
+      <div class="cc up" style="transition-delay:.44s"><span class="cc-icon">🌸</span><em>akuu mencintaimu bukann karnaa nafsu atau parasmu, tapi akuu mencintaimuu sebagaii pasangann hidupp yang udaa menjadi sebagian dari tanggung jawab akuu. karna semakin dewasa kamu bakall paham sendiri kenapaa tanggung jawab dan kesetiaan lebih mahal di bandingkan paras</em></div>
+    </div>
+    <div class="p5-hearts up" style="transition-delay:.54s;">
+      <span class="ph-icon">💗</span><span class="ph-icon">💖</span><span class="ph-icon">❤️</span><span class="ph-icon">💖</span><span class="ph-icon">💗</span>
+    </div>
+    <p class="p5-sig up" style="transition-delay:.64s;padding-bottom:3rem;">— buat kamuu, dengan sepenuh hati akuu 💕</p>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
